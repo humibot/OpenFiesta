@@ -1,2 +1,6 @@
 # OpenFiesta
-AI-powered project managed by HumiBot.
+
+A modern AI-powered project.
+
+## Getting Started
+Coming soon.
